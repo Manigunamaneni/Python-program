@@ -1,0 +1,9 @@
+seconds=98656
+hours=seconds//3600
+remaining_time=seconds-(hours*3600)
+min=remaining_time//60
+rem_sec=remaining_time-(min*60)
+print(hours,":",min,":",rem_sec)
+print(hours)
+print(min)
+print(rem_sec)
