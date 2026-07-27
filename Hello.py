@@ -1,7 +1,7 @@
 a=10
 b=20
 c=30
-d=100
+d=140
 if a>b:
     if a>c:
         if a>d:
